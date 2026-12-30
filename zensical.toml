@@ -1,0 +1,65 @@
+# Bag End — https://bag-end.r1ce0melette.blog
+# Zensical configuration. Reference: https://zensical.org/docs/setup/basics/
+
+[project]
+site_name = "Bag End"
+site_url = "https://bag-end.r1ce0melette.blog"
+site_description = "Security writeups, CTF notes, and projects"
+site_author = "r1ce0melette"
+copyright = "&copy; 2026 r1ce0melette"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = [
+  "stylesheets/extra.css",
+]
+
+# Keep the menu short on purpose — writeups are discovered via tags + search,
+# so they do NOT each get their own entry in the sidebar.
+nav = [
+  { "Home" = "index.md" },
+  { "Writeups" = "writeups/index.md" },
+  { "Projects" = "projects/index.md" },
+]
+
+# Extensions for image sizing, grid/card layouts, and icons.
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+
+# Native tags plugin — powers the auto-updating Writeups index
+# (renders <!-- material/tags --> into a browsable tag cloud).
+[project.plugins.tags]
+
+[project.theme]
+variant = "modern"
+features = [
+  "navigation.tabs",   # top tabs instead of one long sidebar
+  "navigation.path",   # breadcrumbs
+  "navigation.top",    # back-to-top button
+]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "teal"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "teal"
+accent = "indigo"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+# Footer social links. 
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/R1ce0melette"
+name = "R1ce0melette on GitHub"
+# template social links
+# [[project.extra.social]]
+# icon = "fontawesome/solid/paper-plane"
+# link = "mailto:you@example.com"

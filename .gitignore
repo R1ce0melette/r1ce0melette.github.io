@@ -1,0 +1,8 @@
+# Build output
+/site/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
