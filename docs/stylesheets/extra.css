@@ -18,10 +18,66 @@
   margin: 0 0 0.25rem;
 }
 
+/* ---------- Hobbit / Shire palette ---------- */
+/* Primary = moss/fern green (the Shire), Accent = honey gold (the Ring). */
+:root > * {
+  --md-primary-fg-color: #4f7942;
+  --md-primary-fg-color--light: #6f9a5f;
+  --md-primary-fg-color--dark: #3b5c31;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #c8963e;
+  --md-accent-fg-color--transparent: #c8963e1a;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #7ba56f;
+  --md-primary-fg-color--light: #a3c399;
+  --md-primary-fg-color--dark: #5a7d52;
+  --md-accent-fg-color: #d9a84b;
+  --md-accent-fg-color--transparent: #d9a84b1a;
+}
+
 /* ---------- Header: align search button with the content margin ---------- */
 .md-header__inner {
   padding: 0 0.8rem;
 }
 .md-search__button {
   width: 10.5rem;
+}
+
+/* ---------- Tag cloud (Writeups page) ---------- */
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+}
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 0.0625rem solid var(--md-default-fg-color--lightest);
+  background-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color);
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+.tag-chip:hover {
+  background-color: var(--md-default-fg-color--lighter);
+}
+.tag-chip.active {
+  background-color: var(--md-primary-fg-color);
+  border-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+.tag-panel {
+  margin: 0 0 1rem;
+}
+.tag-panel ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
 }

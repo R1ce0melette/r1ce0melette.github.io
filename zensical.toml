@@ -12,6 +12,9 @@ site_dir = "site"
 extra_css = [
   "stylesheets/extra.css",
 ]
+extra_javascript = [
+  "javascripts/tags.js",
+]
 
 # Keep the menu short on purpose — writeups are discovered via tags + search,
 # so they do NOT each get their own entry in the sidebar.
@@ -30,7 +33,9 @@ pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
 
 # Native tags plugin — powers the auto-updating Writeups index
 # (renders <!-- material/tags --> into a browsable tag cloud).
+# listings_toc = false keeps the per-tag headings out of the page's TOC sidebar.
 [project.plugins.tags]
+listings_toc = false
 
 [project.theme]
 variant = "modern"
@@ -42,15 +47,15 @@ features = [
 
 [[project.theme.palette]]
 scheme = "default"
-primary = "teal"
-accent = "indigo"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
 scheme = "slate"
-primary = "teal"
-accent = "indigo"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 
